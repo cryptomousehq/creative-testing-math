@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this data or software, please cite it as below."
+type: software
+title: "Creative Testing Math"
+authors:
+  - name: "CryptoMouse"
+url: "https://crypto-mouse.com/creative-testing-calculator/"
+repository-code: "https://github.com/cryptomousehq/creative-testing-math"
+version: "1.0.0"
+date-released: 2027-01-01
+license: MIT
+keywords:
+  - creative-testing
+  - meta-ads
+  - advertising
+  - probability
+  - ab-testing
+  - calculator
+  - dataset
+  - python
